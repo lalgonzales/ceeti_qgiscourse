@@ -5,7 +5,7 @@ number-sections: false
 toc: true
 ---
 
-*Última actualización: abril de 2026*
+*Última actualización: diciembre de 2026*
 
 ## Quiénes somos
 
@@ -23,14 +23,14 @@ Sin embargo, utilizamos herramientas de análisis de terceros que pueden recopil
 
 ### Google Analytics (vía Google Tag Manager)
 
-Usamos **Google Tag Manager (GTM-PVHS7PQJ)** para activar Google Analytics en este sitio. Esta herramienta recopila datos de manera anónima para entender cómo los estudiantes usan el sitio, incluyendo:
+Si usted lo acepta en el aviso de cookies, el sitio carga **Google Tag Manager (GTM-PVHS7PQJ)**, que activa Google Analytics. Esta herramienta recopila datos de manera anónima para entender cómo los estudiantes usan el sitio, incluyendo:
 
 - Páginas visitadas y tiempo de permanencia
-- País/región de acceso (no se almacena IP completa)
+- País o región aproximada (Google Analytics 4 no registra ni almacena direcciones IP)
 - Tipo de dispositivo y navegador
 - Fuente de tráfico (ej. enlace directo, motor de búsqueda)
 
-Google Analytics **no recopila** nombre, correo electrónico ni ningún dato que le identifique personalmente.
+Google Analytics **no recopila** nombre, correo electrónico ni ningún dato que le identifique personalmente. **Si no acepta, Google Tag Manager y Google Analytics no se cargan.**
 
 Para más información sobre cómo Google procesa estos datos, consulte la [Política de Privacidad de Google](https://policies.google.com/privacy).
 
@@ -38,14 +38,16 @@ Para más información sobre cómo Google procesa estos datos, consulte la [Pol�
 
 ## Cookies
 
-Este sitio utiliza cookies de Google Analytics para distinguir visitas únicas y analizar el tráfico. Estas cookies son de tipo **analítico/estadístico** y no se usan con fines publicitarios.
+Si usted acepta, el sitio usa cookies de Google Analytics para distinguir visitas únicas y analizar el tráfico. Estas cookies son de tipo **analítico/estadístico**, no se usan con fines publicitarios y se crean únicamente después de aceptar.
 
 | Cookie | Propósito | Duración |
 |:-------|:----------|:---------|
 | `_ga` | Distinguir usuarios únicos | 2 años |
 | `_ga_*` | Mantener estado de sesión | 2 años |
 
-Puede desactivar las cookies de Google Analytics instalando el [complemento de exclusión de Google Analytics](https://tools.google.com/dlpage/gaoptout) en su navegador.
+El aviso guarda su elección en cookies propias del sitio (`cookie_consent_level`, `cookie_consent_user_accepted`, `cookie_consent_user_consent_token`) para no volver a preguntarle; estas no envían datos a nadie.
+
+**Cambiar su elección:** <a href="#" id="open_preferences_center">Preferencias de cookies</a>. También puede borrar las cookies del sitio en su navegador o instalar el [complemento de exclusión de Google Analytics](https://tools.google.com/dlpage/gaoptout).
 
 ---
 
